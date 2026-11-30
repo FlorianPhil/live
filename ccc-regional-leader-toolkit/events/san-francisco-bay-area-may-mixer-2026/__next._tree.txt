@@ -1,0 +1,9 @@
+:HL["/live/ccc-regional-leader-toolkit/_next/static/chunks/2l6a5ic7-p9dg.css","style"]
+:HL["/live/ccc-regional-leader-toolkit/_next/static/chunks/0j38etr29tz4w.css","style"]
+:HL["/live/ccc-regional-leader-toolkit/_next/static/chunks/0by53ptobbyi3.css","style"]
+:HL["/live/ccc-regional-leader-toolkit/assets/fonts/outfit-600.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/live/ccc-regional-leader-toolkit/assets/fonts/public-sans-400.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/live/ccc-regional-leader-toolkit/assets/logo/ccc-lockup-horizontal-inverse.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"c","k":"events/san-francisco-bay-area-may-mixer-2026","s":[]},"h":65600,"c":"$Q2"}]]
+0:{"b":"5ezJiOYuw5zAW23WHvU8A","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
