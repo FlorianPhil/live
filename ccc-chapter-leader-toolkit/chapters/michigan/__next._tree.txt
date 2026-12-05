@@ -6,4 +6,4 @@
 :HL["/assets/img/heroes/us-midwest.webp","image",{"imageSrcSet":"/assets/img/heroes/us-midwest-480w.webp 480w, /assets/img/heroes/us-midwest-800w.webp 800w, /assets/img/heroes/us-midwest-1200w.webp 1200w, /assets/img/heroes/us-midwest.webp 1600w","imageSizes":"100vw"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"chapters/michigan","s":[]},"h":65600,"c":"$Q2"}]]
-0:{"b":"HGS6qDz-vWSHmsy3b6akF","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"2xGfl-87KNnSez7jWrmkm","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
