@@ -6,4 +6,4 @@
 :HL["/assets/img/other/whitepaper-cover.webp","image",{"imageSrcSet":"/assets/img\\other\\whitepaper-cover-480w.webp 480w, /assets/img\\other\\whitepaper-cover-800w.webp 800w, /assets/img\\other\\whitepaper-cover-1200w.webp 1200w, /assets/img/other/whitepaper-cover.webp 1545w","imageSizes":"(min-width: 1024px) 360px, 220px"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"resources/whitepaper","s":[]},"h":65600,"c":"$Q2"}]]
-0:{"b":"h3XXp1hkg2MOWQNLaj6vM","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"AwV4vAsIDCWUWgikfbh7W","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
