@@ -6,4 +6,4 @@
 :HL["/assets/generated/e1-pricing-review-3x2.webp","image",{"imageSrcSet":"/assets/generated\\e1-pricing-review-3x2-480w.webp 480w, /assets/generated\\e1-pricing-review-3x2-800w.webp 800w, /assets/generated\\e1-pricing-review-3x2-1200w.webp 1200w, /assets/generated/e1-pricing-review-3x2.webp 1536w","imageSizes":"(min-width: 1024px) 560px, 100vw"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"resources/cannabis-price-wars","s":[]},"h":65600,"c":"$Q2"}]]
-0:{"b":"9_8h4nHUEVe53mjYGmoZI","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"iIOmYWjpm4_tbklubzlys","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
