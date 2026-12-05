@@ -1,0 +1,8 @@
+:HL["/live/ccc-chapter-leader-toolkit/_next/static/chunks/2l6a5ic7-p9dg.css","style"]
+:HL["/live/ccc-chapter-leader-toolkit/_next/static/chunks/02za382ix60fm.css","style"]
+:HL["/assets/fonts/outfit-600.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/assets/fonts/public-sans-400.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/assets/logo/ccc-lockup-horizontal-inverse.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"c","k":"events/virtual-call-midwest-july-networking-call-2026","s":[]},"h":65600,"c":"$Q2"}]]
+0:{"b":"v7Im2mX-xxJ_Zy9Dp-UZ3","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
