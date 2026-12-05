@@ -5,4 +5,4 @@
 :HL["/assets/logo/ccc-lockup-horizontal-inverse.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"events/berlin-coffee-networking-mixer-icbc-2026","s":[]},"h":65600,"c":"$Q2"}]]
-0:{"b":"LthsrbHGbzPCz2eMd87Nw","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"h3XXp1hkg2MOWQNLaj6vM","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

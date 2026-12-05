@@ -6,4 +6,4 @@
 :HL["/assets/generated/f1-ivory-paper-3x1.webp","image",{"imageSrcSet":"/assets/generated\\f1-ivory-paper-3x1-480w.webp 480w, /assets/generated\\f1-ivory-paper-3x1-800w.webp 800w, /assets/generated\\f1-ivory-paper-3x1-1200w.webp 1200w, /assets/generated\\f1-ivory-paper-3x1-1600w.webp 1600w, /assets/generated/f1-ivory-paper-3x1.webp 2400w","imageSizes":"100vw"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"resources/cannabis-consumer-education","s":[]},"h":65600,"c":"$Q2"}]]
-0:{"b":"LthsrbHGbzPCz2eMd87Nw","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"h3XXp1hkg2MOWQNLaj6vM","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
